@@ -1,0 +1,2 @@
+# PREDICTING-THE-SCHOOL-DROP-OUT-RATE-FOR-STUDENTS-A-MACHINE-LEARNING-MODEL
+A school dropout is an individual who after fully enrolling for a course at an institution discontinues their education before course completion and is not enrolled at any other institution[1] .  According to United Nations Educational, Scientific and Cultural Organization, more than 272 million children and youth are school drop o
